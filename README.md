@@ -11,7 +11,7 @@ A recruiter-friendly, responsive web adaptation of **Team 18’s Power BI academ
 - Power Query data type standardization and an auditable DAX sales measure.
 - Translation of an existing business report into accessible, responsive web visuals.
 - Cross-filtering by region, fuel, year and model; reset, exact-value table and filtered CSV export.
-- Compare two or three models using the checkbox selector above the dashboard. Comparison cards show sales and share of all-model sales within the selected year/region/fuel scope; a multi-line trend and exact annual table show differences over time. The selected model union also filters the dashboard and CSV export. Clear comparison or Reset filters restores all models.
+- Multi-select every filter: years, regions, fuel types and models, with no three-item limit. Choose Compare by and Break down by independently to study intersections. Cards, grouped charts, exact-value tables and both CSV exports share the same filter scope. Empty selections mean all values. Sales share retains other filters while removing the comparison dimension filter. Compare sales volume, academic revenue or source-record counts.
 - Source comparison, metric reconciliation and correction of unsupported narrative claims.
 - Privacy-conscious publication: aggregate data only, no PBIX binaries or personal source paths.
 
