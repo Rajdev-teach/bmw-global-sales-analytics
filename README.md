@@ -39,7 +39,7 @@ The top five are **7 Series, i8, X1, 3 Series, i3**. Model shares use the curren
 
 ## Presentation fidelity
 
-The final source has four pages: Project & Research Questions; BMW Sales Dashboard; Conclusion Page; More INFO. The web navigation preserves that sequence. The light report canvas, blue accents, left filters, total-sales card, regional stacked columns, model-share donut, trend line and top-five bars preserve the original visual hierarchy. The map is adapted to a labeled regional locator; it is not a Power BI map or geographic boundary map. Mobile stacks panels vertically. A model selector, accessible table and export are web additions.
+The final source has four pages: Project & Research Questions; BMW Sales Dashboard; Conclusion Page; More INFO. The web navigation preserves that sequence as Project brief, Dashboard, Insights and Methodology. The redesigned presentation retains the source measures and core charts, with compact multi-select filters, a performance overview and a separate comparison studio. Ranked regional bars replace the geographic locator. Mobile stacks panels vertically. Comparison summaries, exact-value tables and CSV exports are web additions; this is an adapted portfolio interface, not a pixel-identical Power BI reproduction.
 
 The earlier deliverable instead contains Content; BMW Revenue and Powertrain Insights; BMW Global Sales Overview; Sales Drivers — Price, Fuel, and Transmission. Its raw layouts were inspected, including chart bindings, filters and positions. See [sanitized inventory](docs/report-inventory.json). No native Power BI screenshot is claimed: layouts were inspected from the report package.
 
