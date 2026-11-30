@@ -2,6 +2,8 @@
 
 A recruiter-friendly, responsive web adaptation of **Team 18’s Power BI academic project**, built from the actual embedded report data. Explore sales trends, regional performance and model share across 2010–2024 without a Power BI account.
 
+[Live dashboard](https://bmw-global-sales-analytics.vercel.app) · [LinkedIn announcement](https://www.linkedin.com/feed/update/urn:li:activity:7533111636992106496/)
+
 **Academic dataset — not official BMW corporate sales.** The final report describes the source as publicly available or simulated. No verifiable original dataset URL or license was embedded. This independent project has no affiliation with BMW.
 
 ## What this demonstrates
@@ -62,6 +64,8 @@ npm start
 ```
 
 Open `http://127.0.0.1:4173`. Deploy on Vercel as an Other/static project with output directory `public`, no build or install command. `vercel.json` supplies response security headers.
+
+The initial production release was deployed directly from reviewed files. Vercel could not link the new repository because its GitHub integration was unavailable; automatic deployment on GitHub pushes is not configured.
 
 ## Privacy and security
 
