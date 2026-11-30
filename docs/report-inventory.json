@@ -1,0 +1,847 @@
+{
+  "Final_Deliverable_FP_Team18": {
+    "pages": [
+      {
+        "name": "Project  & Research Questions",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              0,
+              1280.398313955133,
+              35.92067668109423
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              35.92067668109423,
+              1280.398313955133,
+              488.98469546521824
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              877.1597499222042,
+              683.6515884466321,
+              403.23856403292876,
+              35.92067668109423
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "BMW Sales Dashboard (2010\u20132024)",
+        "width": 1820,
+        "height": 1080,
+        "visuals": [
+          {
+            "type": "barChart",
+            "position": [
+              929.2302469659678,
+              586.5354041132705,
+              497.56655068035866,
+              336.10455741322244
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Model",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Model"
+                }
+              ]
+            }
+          },
+          {
+            "type": "donutChart",
+            "position": [
+              1321.3522306147274,
+              113.68242383094288,
+              499.21412204022744,
+              472.8529802823276
+            ],
+            "projections": {
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ],
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Model",
+                  "active": true
+                }
+              ]
+            }
+          },
+          {
+            "type": "advancedSlicerVisual",
+            "position": [
+              0,
+              586.5354041132705,
+              341.04727149282866,
+              336.10455741322244
+            ],
+            "projections": {
+              "Values": [
+                {
+                  "queryRef": "Worksheet.Year"
+                }
+              ]
+            }
+          },
+          {
+            "type": "listSlicer",
+            "position": [
+              0,
+              113.68242383094288,
+              341.04727149282866,
+              322.9239865342725
+            ],
+            "projections": {
+              "Values": [
+                {
+                  "queryRef": "Worksheet.Region",
+                  "active": true
+                }
+              ]
+            }
+          },
+          {
+            "type": "card",
+            "position": [
+              341.04727149282866,
+              113.68242383094288,
+              403.65498316784067,
+              472.8529802823276
+            ],
+            "projections": {
+              "Values": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ]
+            }
+          },
+          {
+            "type": "lineChart",
+            "position": [
+              341.04727149282866,
+              586.5354041132705,
+              588.1829754731392,
+              336.10455741322244
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Year",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "map",
+            "position": [
+              1425.1492262864579,
+              586.5354041132705,
+              393.76955500862823,
+              336.10455741322244
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Region",
+                  "active": true
+                }
+              ],
+              "Size": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "columnChart",
+            "position": [
+              744.7022546606693,
+              113.68242383094288,
+              576.649975954058,
+              472.8529802823276
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Year",
+                  "active": true
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Region"
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "advancedSlicerVisual",
+            "position": [
+              0,
+              436.6064103652154,
+              341.04727149282866,
+              149.9289937480551
+            ],
+            "projections": {
+              "Values": [
+                {
+                  "queryRef": "Worksheet.Fuel_Type"
+                }
+              ]
+            }
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              1.6475713598687374,
+              1818.918781295086,
+              47.779569436193384
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              1036.322385357436,
+              291.6201306967665,
+              44.48442671645591
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              1678.8752157062434,
+              1036.322385357436,
+              140.04356558884268,
+              44.48442671645591
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "Conclusion Page",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              0,
+              1280.398313955133,
+              679.0166624232652
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              679.0166624232652,
+              122.82553961922544,
+              40.55560270446123
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              1163.3664318651163,
+              679.0166624232652,
+              117.0318820900167,
+              40.55560270446123
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "More INFO",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              0,
+              1280.398313955133,
+              679.0166624232652
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              679.0166624232652,
+              188.87323545220514,
+              40.55560270446123
+            ],
+            "projections": null
+          }
+        ]
+      }
+    ],
+    "schema": [
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Model",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Year",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Region",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Color",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Fuel_Type",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Transmission",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Engine_Size_L",
+        "PandasDataType": "Float64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Mileage_KM",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Price_USD",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Sales_Volume",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Sales_Classification",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Revenue",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Model_Share",
+        "PandasDataType": "Float64"
+      }
+    ],
+    "measures": [
+      {
+        "TableName": "Worksheet",
+        "Name": "Is Top5 Model",
+        "Expression": null,
+        "DisplayFolder": null,
+        "Description": null
+      },
+      {
+        "TableName": "Worksheet",
+        "Name": "Total Sales",
+        "Expression": "SUM('Worksheet'[Sales_Volume])\n",
+        "DisplayFolder": null,
+        "Description": null
+      },
+      {
+        "TableName": "Worksheet",
+        "Name": "Total Revenue",
+        "Expression": "SUM('Worksheet'[Revenue])\n",
+        "DisplayFolder": null,
+        "Description": null
+      }
+    ],
+    "relationships": []
+  },
+  "Second_deliverable_FP_Team[18]": {
+    "pages": [
+      {
+        "name": "Content",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              0,
+              1280.398313955133,
+              35.92067668109423
+            ],
+            "projections": null
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              35.92067668109423,
+              1280.398313955133,
+              488.98469546521824
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "BMW Revenue and Powertrain Insights",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "lineChart",
+            "position": [
+              0,
+              0,
+              639.6197912246456,
+              298.95272850717134
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Year",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "columnChart",
+            "position": [
+              639.6197912246456,
+              0,
+              640.7785227304875,
+              298.95272850717134
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Year",
+                  "active": true
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Region"
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "map",
+            "position": [
+              0,
+              298.95272850717134,
+              1280.398313955133,
+              338.3495997057908
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Region",
+                  "active": true
+                }
+              ],
+              "Size": [
+                {
+                  "queryRef": "Sum(Worksheet.Sales_Volume)"
+                }
+              ]
+            }
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              637.3023282129622,
+              1280.398313955133,
+              82.2699369147642
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "BMW Global Sales Overview (2010\u20132024)",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "barChart",
+            "position": [
+              1.1587315058417493,
+              268.8257093552859,
+              638.4610597188039,
+              309.3813120597471
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Model",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Model"
+                }
+              ]
+            }
+          },
+          {
+            "type": "donutChart",
+            "position": [
+              640.7785227304875,
+              268.8257093552859,
+              639.6197912246456,
+              309.3813120597471
+            ],
+            "projections": {
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ],
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Model",
+                  "active": true
+                }
+              ]
+            }
+          },
+          {
+            "type": "lineChart",
+            "position": [
+              640.7785227304875,
+              0,
+              626.8737446603864,
+              268.8257093552859
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Year",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ]
+            }
+          },
+          {
+            "type": "kpi",
+            "position": [
+              0,
+              0,
+              639.6197912246456,
+              268.8257093552859
+            ],
+            "projections": {
+              "Indicator": [
+                {
+                  "queryRef": "CountNonNull(Worksheet.Region)"
+                }
+              ],
+              "TrendLine": [
+                {
+                  "queryRef": "Worksheet.Model"
+                }
+              ]
+            }
+          },
+          {
+            "type": "textbox",
+            "position": [
+              1.1587315058417493,
+              578.207021415033,
+              1278.0808509434496,
+              141.36524371269343
+            ],
+            "projections": null
+          }
+        ]
+      },
+      {
+        "name": "Sales Drivers \u2013 Price, Fuel, and Transmission",
+        "width": 1280,
+        "height": 720,
+        "visuals": [
+          {
+            "type": "kpi",
+            "position": [
+              10.428583552575745,
+              0,
+              296.63526549548783,
+              280.41302441370334
+            ],
+            "projections": {
+              "TrendLine": [
+                {
+                  "queryRef": "Worksheet.Mileage_KM"
+                }
+              ],
+              "Goal": [
+                {
+                  "queryRef": "Sum(Worksheet.Price_USD)"
+                }
+              ],
+              "Indicator": [
+                {
+                  "queryRef": "Worksheet.Total Revenue"
+                }
+              ]
+            }
+          },
+          {
+            "type": "barChart",
+            "position": [
+              10.428583552575745,
+              289.68287646043734,
+              1269.9697304025574,
+              311.6987750714306
+            ],
+            "projections": {
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Fuel_Type",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "CountNonNull(Worksheet.Transmission)"
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Sales_Volume"
+                }
+              ]
+            }
+          },
+          {
+            "type": "scatterChart",
+            "position": [
+              307,
+              0,
+              973,
+              280
+            ],
+            "projections": {
+              "X": [
+                {
+                  "queryRef": "Sum(Worksheet.Price_USD)",
+                  "active": true
+                }
+              ],
+              "Y": [
+                {
+                  "queryRef": "Worksheet.Total Sales"
+                }
+              ],
+              "Category": [
+                {
+                  "queryRef": "Worksheet.Model",
+                  "active": true
+                }
+              ],
+              "Size": [
+                {
+                  "queryRef": "Worksheet.Total Revenue"
+                }
+              ],
+              "Series": [
+                {
+                  "queryRef": "Worksheet.Fuel_Type"
+                }
+              ]
+            }
+          },
+          {
+            "type": "textbox",
+            "position": [
+              0,
+              601.25,
+              1280,
+              118.75
+            ],
+            "projections": null
+          }
+        ]
+      }
+    ],
+    "schema": [
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Model",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Year",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Region",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Color",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Fuel_Type",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Transmission",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Engine_Size_L",
+        "PandasDataType": "Float64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Mileage_KM",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Price_USD",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Sales_Volume",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Sales_Classification",
+        "PandasDataType": "string"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Revenue",
+        "PandasDataType": "Int64"
+      },
+      {
+        "TableName": "Worksheet",
+        "ColumnName": "Model_Share",
+        "PandasDataType": "Float64"
+      }
+    ],
+    "measures": [
+      {
+        "TableName": "Worksheet",
+        "Name": "Is Top5 Model",
+        "Expression": null,
+        "DisplayFolder": null,
+        "Description": null
+      },
+      {
+        "TableName": "Worksheet",
+        "Name": "Total Sales",
+        "Expression": "SUM('Worksheet'[Sales_Volume])\n",
+        "DisplayFolder": null,
+        "Description": null
+      },
+      {
+        "TableName": "Worksheet",
+        "Name": "Total Revenue",
+        "Expression": "SUM('Worksheet'[Revenue])\n",
+        "DisplayFolder": null,
+        "Description": null
+      }
+    ],
+    "relationships": []
+  }
+}
